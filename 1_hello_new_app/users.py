@@ -13,7 +13,6 @@ def get_users():
         "users": ["Shubham", "Rahul", "Amit"]
     }
 
-
 @app.get("/login")
 def create_user():
     return {
